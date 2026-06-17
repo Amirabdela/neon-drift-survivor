@@ -21,6 +21,7 @@ This project provides a practical demonstration of technologies used in wireless
 * Arduino Uno/Nano (optional)
 * Transmitter coil
 * Receiver coil
+
 * MOSFET driver circuit
 * DC power supply
 * DC motor
